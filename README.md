@@ -1,7 +1,7 @@
 # CAIN-42 · RSI-LINEAGE-1 Stage 2b
 
 **Status: AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED**
-**External replications: 0 · Model calls: 0**
+**External verification of this repository: open · Model calls: 0**
 **Verdict: `NOT_SUPPORTED`** — secondary label `TASK_SELECTION_DEV_PROTECTED_SHIFT`
 
 Stage 2b executed within the declared budget: G0 discovery `90,374,400` ops, G1/G2
@@ -61,3 +61,6 @@ penalty in selection, same protected seeds and ceilings, new preregistration. Do
 mechanism space before the representativeness problem is fixed.
 
 **Status remains:** AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED.
+
+## External verification of CAIN-42
+[Amanda](https://github.com/cainstudio/cain-42-external-review-ledger) signed a paid offline review of 100 public repositories (165 checks, 8 December 2026). [Darla Brown](https://zenodo.org/records/25246277) signed a reproduction of the frozen KSR-81R engine (15 December 2026; raw output not public yet). Neither covered this repository.
